@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HK MUSA Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>📸 HK MUSA Gallery</h1>
+    <div class="top-bar">
+      <div class="filter-buttons">
+        <button onclick="filterGallery('all')">All</button>
+        <button onclick="filterGallery('nature')">Nature</button>
+        <button onclick="filterGallery('travel')">Travel</button>
+      </div>
+      <button id="modeToggle">🌙 Dark Mode</button>
+    </div>
+  </header>
+
+  <div class="gallery">
+    <div class="img-wrapper">
+      <img src="images/img1.jpg" data-category="nature" data-title="Sunset" class="gallery-img" />
+      <span class="watermark">HK MUSA</span>
+    </div>
+    <div class="img-wrapper">
+      <img src="images/img2.jpg" data-category="travel" data-title="Mountains" class="gallery-img" />
+      <span class="watermark">HK MUSA</span>
+    </div>
+    <div class="img-wrapper">
+      <img src="images/img3.jpg" data-category="nature" data-title="River" class="gallery-img" />
+      <span class="watermark">HK MUSA</span>
+    </div>
+  
+  </div>
+
+
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" />
+    <p id="img-title" class="img-title"></p>
+    <div class="nav">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
